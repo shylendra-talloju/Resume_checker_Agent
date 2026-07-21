@@ -1,0 +1,5 @@
+John Doe
+john.doe@example.com
+Experienced Software Engineer with skills in React, TypeScript, and Node.js.
+Worked as a Senior Developer at TechCorp.
+Bachelor of Science in Computer Science from State University.

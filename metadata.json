@@ -1,0 +1,6 @@
+{
+  "name": "Resume Analyzer Pro",
+  "description": "An enterprise-grade ATS resume analyzer that evaluates resumes against job descriptions, providing detailed ATS scoring, keyword mapping, skill analysis, and AI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
